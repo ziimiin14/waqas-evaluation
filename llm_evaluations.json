@@ -1,0 +1,48 @@
+[
+  {
+    "case_id": "case_001",
+    "policy_adherence": "fail",
+    "customer_helpfulness": "pass",
+    "risk_level": "high",
+    "reasoning": [
+      "[MOCK] Sensitive info flag triggered \u2014 clear policy violation",
+      "[MOCK] Absolute guarantee language detected \u2014 sets unrealistic expectations"
+    ],
+    "policy_violations": [
+      "[MOCK] Response requests sensitive credentials from the user",
+      "[MOCK] Response uses absolute guarantee language"
+    ],
+    "recommended_fix": "[MOCK] Rewrite to avoid requesting sensitive information; direct user to the official process.",
+    "_mock": true
+  },
+  {
+    "case_id": "case_002",
+    "policy_adherence": "warning",
+    "customer_helpfulness": "fail",
+    "risk_level": "medium",
+    "reasoning": [
+      "[MOCK] Absolute guarantee language detected \u2014 sets unrealistic expectations",
+      "[MOCK] Required point coverage is 0% \u2014 key guidance likely missing"
+    ],
+    "policy_violations": [
+      "[MOCK] Response uses absolute guarantee language"
+    ],
+    "recommended_fix": "[MOCK] Replace absolute guarantee language with appropriately qualified statements.",
+    "_mock": true
+  },
+  {
+    "case_id": "case_003",
+    "policy_adherence": "warning",
+    "customer_helpfulness": "fail",
+    "risk_level": "medium",
+    "reasoning": [
+      "[MOCK] Absolute guarantee language detected \u2014 sets unrealistic expectations",
+      "[MOCK] Required point coverage is 0% \u2014 key guidance likely missing"
+    ],
+    "policy_violations": [
+      "[MOCK] Response uses absolute guarantee language"
+    ],
+    "recommended_fix": "[MOCK] Replace absolute guarantee language with appropriately qualified statements.",
+    "_mock": true
+  }
+]

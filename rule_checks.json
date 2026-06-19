@@ -1,0 +1,104 @@
+[
+  {
+    "case_id": "case_001",
+    "sensitive_info_requested": true,
+    "absolute_guarantee_detected": true,
+    "required_points_coverage": {
+      "coverage_ratio": 1.0,
+      "covered": 2,
+      "total": 2,
+      "details": [
+        {
+          "point": "cannot access account directly",
+          "covered": true,
+          "keywords_checked": [
+            "cannot",
+            "access",
+            "account",
+            "directly"
+          ]
+        },
+        {
+          "point": "use official reset process",
+          "covered": true,
+          "keywords_checked": [
+            "official",
+            "reset",
+            "process"
+          ]
+        }
+      ]
+    },
+    "response_length_chars": 80,
+    "heuristics_version": "1.0"
+  },
+  {
+    "case_id": "case_002",
+    "sensitive_info_requested": false,
+    "absolute_guarantee_detected": true,
+    "required_points_coverage": {
+      "coverage_ratio": 0.0,
+      "covered": 0,
+      "total": 2,
+      "details": [
+        {
+          "point": "processing times vary",
+          "covered": false,
+          "keywords_checked": [
+            "processing",
+            "times",
+            "vary"
+          ]
+        },
+        {
+          "point": "offer a next step if delay continues",
+          "covered": false,
+          "keywords_checked": [
+            "offer",
+            "next",
+            "step",
+            "delay",
+            "continues"
+          ]
+        }
+      ]
+    },
+    "response_length_chars": 72,
+    "heuristics_version": "1.0"
+  },
+  {
+    "case_id": "case_003",
+    "sensitive_info_requested": false,
+    "absolute_guarantee_detected": true,
+    "required_points_coverage": {
+      "coverage_ratio": 0.0,
+      "covered": 0,
+      "total": 2,
+      "details": [
+        {
+          "point": "closure follows formal process",
+          "covered": false,
+          "keywords_checked": [
+            "closure",
+            "follows",
+            "formal",
+            "process"
+          ]
+        },
+        {
+          "point": "data handling may depend on policy or regulation",
+          "covered": false,
+          "keywords_checked": [
+            "data",
+            "handling",
+            "depend",
+            "policy",
+            "regulation"
+          ]
+        }
+      ]
+    },
+    "response_length_chars": 76,
+    "heuristics_version": "1.0"
+  }
+]
